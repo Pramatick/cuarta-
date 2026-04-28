@@ -1,0 +1,41 @@
+*{
+    /*medidas de caja bordes de caja*/
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: aquamarine;
+}
+header{
+    background-color: blue;
+    height: 120px
+}
+
+nav{
+    background-color: blueviolet;
+    height: 50px;
+}
+a{
+    background-color: rgb(129, 246, 13);
+    padding: 7px;
+    margin: 6px;
+    border-radius: 10%;
+    color: crimson
+}
+/*impregnando propiedades a padres he hijos*/
+ul li a{
+    border: solid 3px cadetblue;
+
+}
+/*css de padre a hijo*/
+section footer{
+    background-color: darkgreen;
+    color: darkgoldenrod;
+
+} 
+footer{
+    background-color: black;
+    color: aqua;
+}
